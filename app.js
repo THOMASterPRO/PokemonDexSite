@@ -25,6 +25,35 @@ const elements = {
 };
 
 const generationStarts = [1, 152, 252, 387, 494, 650, 722, 810, 906];
+// Alternate-form sprite IDs keyed by each entry's checklist card order.
+const alternateSpriteIds = new Map([
+  [20, 10091], [22, 10092], [29, 10100], [31, 10101], [33, 10102],
+  [43, 10103], [45, 10104], [58, 10105], [60, 10106], [62, 10107],
+  [63, 10161], [65, 10108], [71, 10229], [73, 10230], [89, 10109],
+  [91, 10110], [93, 10111], [95, 10162], [97, 10163], [99, 10164],
+  [101, 10165], [105, 10166], [111, 10112], [113, 10113], [125, 10231],
+  [127, 10232], [130, 10114], [133, 10115], [139, 10167], [152, 10168],
+  [159, 10250], [160, 10251], [161, 10252], [178, 10169], [180, 10170],
+  [182, 10171], [194, 10233], [232, 10253], [238, 10172], [251, 10234],
+  [256, 10235], [264, 10173], [306, 10174], [308, 10175], [396, 10013],
+  [397, 10014], [398, 10015], [434, 10001], [435, 10002], [436, 10003],
+  [466, 10004], [467, 10005], [537, 10008], [538, 10009], [539, 10010],
+  [540, 10011], [541, 10012], [546, 10245], [548, 10246], [552, 10007],
+  [558, 10006], [570, 10236], [617, 10237], [619, 10016], [620, 10247],
+  [625, 10176], [627, 10017], [628, 10177], [629, 10178], [637, 10179],
+  [646, 10238], [648, 10239], [702, 10180], [713, 10240], [727, 10019],
+  [729, 10020], [733, 10021], [735, 10023], [736, 10022], [738, 10024],
+  [740, 10018], [788, 10025], [792, 10026], [817, 10241], [819, 10242],
+  [827, 10243], [834, 10181], [835, 10120], [838, 10086], [843, 10244],
+  [861, 10123], [862, 10124], [863, 10125], [868, 10126], [869, 10152],
+  [871, 10127], [900, 10136], [905, 10143], [928, 10155], [929, 10156],
+  [975, 10182], [976, 10183], [981, 10184], [1008, 10185], [1010, 10186],
+  [1012, 10187], [1024, 10188], [1026, 10189], [1030, 10191],
+  [1042, 10272], [1044, 10248], [1048, 10249], [1060, 10254],
+  [1069, 10257], [1113, 10256], [1128, 10258], [1129, 10259],
+  [1134, 10255], [1152, 10263], [1171, 10273], [1172, 10274],
+  [1173, 10275], [1181, 10276]
+]);
 let collection = [];
 let spreadIndex = 0;
 
@@ -128,16 +157,22 @@ function createPocket(entry, position, pageNumber) {
   spriteFrame.className = "card-sprite-frame";
   if (/^\d+$/.test(entry.pokedexNumber)) {
     const dexNumber = Number(entry.pokedexNumber);
+    const spriteIds = [alternateSpriteIds.get(entry.cardOrder) ?? dexNumber, dexNumber]
+      .filter((id, index, ids) => ids.indexOf(id) === index);
     const sprite = document.createElement("img");
     sprite.className = "card-sprite";
     sprite.alt = `${entry.name} sprite`;
     sprite.loading = "lazy";
     sprite.decoding = "async";
-    sprite.src = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${dexNumber}.png`;
+    const spriteSources = spriteIds.flatMap((id) => [
+      `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${id}.png`,
+      `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`
+    ]);
+    let nextSpriteSource = 0;
     sprite.addEventListener("error", () => {
-      if (sprite.dataset.fallback !== "true") {
-        sprite.dataset.fallback = "true";
-        sprite.src = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${dexNumber}.png`;
+      if (nextSpriteSource < spriteSources.length) {
+        sprite.src = spriteSources[nextSpriteSource];
+        nextSpriteSource += 1;
         return;
       }
 
@@ -146,8 +181,10 @@ function createPocket(entry, position, pageNumber) {
       unavailable.className = "card-sprite-placeholder";
       unavailable.textContent = "Sprite unavailable";
       spriteFrame.append(unavailable);
-    }, { once: false });
+    });
     spriteFrame.append(sprite);
+    sprite.src = spriteSources[nextSpriteSource];
+    nextSpriteSource += 1;
   } else {
     spriteFrame.classList.add("no-dex");
     const unavailable = document.createElement("span");
