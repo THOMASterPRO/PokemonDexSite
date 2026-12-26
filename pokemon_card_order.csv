@@ -1,0 +1,1186 @@
+﻿Pokemon / form,Pokedex number,Card order
+Bulbasaur,0001,1
+Ivysaur,0002,2
+Venusaur,0003,3
+Charmander,0004,4
+Charmeleon,0005,5
+Charizard,0006,6
+Squirtle,0007,7
+Wartortle,0008,8
+Blastoise,0009,9
+Caterpie,0010,10
+Metapod,0011,11
+Butterfree,0012,12
+Weedle,0013,13
+Kakuna,0014,14
+Beedrill,0015,15
+Pidgey,0016,16
+Pidgeotto,0017,17
+Pidgeot,0018,18
+Rattata,0019,19
+Rattata - Alolan Form,0019,20
+Raticate,0020,21
+Raticate - Alolan Form,0020,22
+Spearow,0021,23
+Fearow,0022,24
+Ekans,0023,25
+Arbok,0024,26
+Pikachu,0025,27
+Raichu,0026,28
+Raichu - Alolan Form,0026,29
+Sandshrew,0027,30
+Sandshrew - Alolan Form,0027,31
+Sandslash,0028,32
+Sandslash - Alolan Form,0028,33
+Nidoran♀,0029,34
+Nidorina,0030,35
+Nidoqueen,0031,36
+Nidoran♂,0032,37
+Nidorino,0033,38
+Nidoking,0034,39
+Clefairy,0035,40
+Clefable,0036,41
+Vulpix,0037,42
+Vulpix - Alolan Form,0037,43
+Ninetales,0038,44
+Ninetales - Alolan Form,0038,45
+Jigglypuff,0039,46
+Wigglytuff,0040,47
+Zubat,0041,48
+Golbat,0042,49
+Oddish,0043,50
+Gloom,0044,51
+Vileplume,0045,52
+Paras,0046,53
+Parasect,0047,54
+Venonat,0048,55
+Venomoth,0049,56
+Diglett,0050,57
+Diglett - Alolan Form,0050,58
+Dugtrio,0051,59
+Dugtrio - Alolan Form,0051,60
+Meowth,0052,61
+Meowth - Alolan Form,0052,62
+Meowth - Galarian Form,0052,63
+Persian,0053,64
+Persian - Alolan Form,0053,65
+Psyduck,0054,66
+Golduck,0055,67
+Mankey,0056,68
+Primeape,0057,69
+Growlithe,0058,70
+Growlithe - Hisuian Form,0058,71
+Arcanine,0059,72
+Arcanine - Hisuian Form,0059,73
+Poliwag,0060,74
+Poliwhirl,0061,75
+Poliwrath,0062,76
+Abra,0063,77
+Kadabra,0064,78
+Alakazam,0065,79
+Machop,0066,80
+Machoke,0067,81
+Machamp,0068,82
+Bellsprout,0069,83
+Weepinbell,0070,84
+Victreebel,0071,85
+Tentacool,0072,86
+Tentacruel,0073,87
+Geodude,0074,88
+Geodude - Alolan Form,0074,89
+Graveler,0075,90
+Graveler - Alolan Form,0075,91
+Golem,0076,92
+Golem - Alolan Form,0076,93
+Ponyta,0077,94
+Ponyta - Galarian Form,0077,95
+Rapidash,0078,96
+Rapidash - Galarian Form,0078,97
+Slowpoke,0079,98
+Slowpoke - Galarian Form,0079,99
+Slowbro,0080,100
+Slowbro - Galarian Form,0080,101
+Magnemite,0081,102
+Magneton,0082,103
+Farfetch'd,0083,104
+Farfetch'd - Galarian Form,0083,105
+Doduo,0084,106
+Dodrio,0085,107
+Seel,0086,108
+Dewgong,0087,109
+Grimer,0088,110
+Grimer - Alolan Form,0088,111
+Muk,0089,112
+Muk - Alolan Form,0089,113
+Shellder,0090,114
+Cloyster,0091,115
+Gastly,0092,116
+Haunter,0093,117
+Gengar,0094,118
+Onix,0095,119
+Drowzee,0096,120
+Hypno,0097,121
+Krabby,0098,122
+Kingler,0099,123
+Voltorb,0100,124
+Voltorb - Hisuian Form,0100,125
+Electrode,0101,126
+Electrode - Hisuian Form,0101,127
+Exeggcute,0102,128
+Exeggutor,0103,129
+Exeggutor - Alolan Form,0103,130
+Cubone,0104,131
+Marowak,0105,132
+Marowak - Alolan Form,0105,133
+Hitmonlee,0106,134
+Hitmonchan,0107,135
+Lickitung,0108,136
+Koffing,0109,137
+Weezing,0110,138
+Weezing - Galarian Form,0110,139
+Rhyhorn,0111,140
+Rhydon,0112,141
+Chansey,0113,142
+Tangela,0114,143
+Kangaskhan,0115,144
+Horsea,0116,145
+Seadra,0117,146
+Goldeen,0118,147
+Seaking,0119,148
+Staryu,0120,149
+Starmie,0121,150
+Mr. Mime,0122,151
+Mr. Mime - Galarian Form,0122,152
+Scyther,0123,153
+Jynx,0124,154
+Electabuzz,0125,155
+Magmar,0126,156
+Pinsir,0127,157
+Tauros,0128,158
+Tauros - Paldean Form (Combat Breed),0128,159
+Tauros - Paldean Form (Blaze Breed),0128,160
+Tauros - Paldean Form (Aqua Breed),0128,161
+Magikarp,0129,162
+Gyarados,0130,163
+Lapras,0131,164
+Ditto,0132,165
+Eevee,0133,166
+Vaporeon,0134,167
+Jolteon,0135,168
+Flareon,0136,169
+Porygon,0137,170
+Omanyte,0138,171
+Omastar,0139,172
+Kabuto,0140,173
+Kabutops,0141,174
+Aerodactyl,0142,175
+Snorlax,0143,176
+Articuno,0144,177
+Articuno - Galarian Form,0144,178
+Zapdos,0145,179
+Zapdos - Galarian Form,0145,180
+Moltres,0146,181
+Moltres - Galarian Form,0146,182
+Dratini,0147,183
+Dragonair,0148,184
+Dragonite,0149,185
+Mewtwo,0150,186
+Mew,0151,187
+Chikorita,0152,188
+Bayleef,0153,189
+Meganium,0154,190
+Cyndaquil,0155,191
+Quilava,0156,192
+Typhlosion,0157,193
+Typhlosion - Hisuian Form,0157,194
+Totodile,0158,195
+Croconaw,0159,196
+Feraligatr,0160,197
+Sentret,0161,198
+Furret,0162,199
+Hoothoot,0163,200
+Noctowl,0164,201
+Ledyba,0165,202
+Ledian,0166,203
+Spinarak,0167,204
+Ariados,0168,205
+Crobat,0169,206
+Chinchou,0170,207
+Lanturn,0171,208
+Pichu,0172,209
+Cleffa,0173,210
+Igglybuff,0174,211
+Togepi,0175,212
+Togetic,0176,213
+Natu,0177,214
+Xatu,0178,215
+Mareep,0179,216
+Flaaffy,0180,217
+Ampharos,0181,218
+Bellossom,0182,219
+Marill,0183,220
+Azumarill,0184,221
+Sudowoodo,0185,222
+Politoed,0186,223
+Hoppip,0187,224
+Skiploom,0188,225
+Jumpluff,0189,226
+Aipom,0190,227
+Sunkern,0191,228
+Sunflora,0192,229
+Yanma,0193,230
+Wooper,0194,231
+Wooper - Paldean Form,0194,232
+Quagsire,0195,233
+Espeon,0196,234
+Umbreon,0197,235
+Murkrow,0198,236
+Slowking,0199,237
+Slowking - Galarian Form,0199,238
+Misdreavus,0200,239
+Unown - One form,0201,240
+Wobbuffet,0202,241
+Girafarig,0203,242
+Pineco,0204,243
+Forretress,0205,244
+Dunsparce,0206,245
+Gligar,0207,246
+Steelix,0208,247
+Snubbull,0209,248
+Granbull,0210,249
+Qwilfish,0211,250
+Qwilfish - Hisuian Form,0211,251
+Scizor,0212,252
+Shuckle,0213,253
+Heracross,0214,254
+Sneasel,0215,255
+Sneasel - Hisuian Form,0215,256
+Teddiursa,0216,257
+Ursaring,0217,258
+Slugma,0218,259
+Magcargo,0219,260
+Swinub,0220,261
+Piloswine,0221,262
+Corsola,0222,263
+Corsola - Galarian Form,0222,264
+Remoraid,0223,265
+Octillery,0224,266
+Delibird,0225,267
+Mantine,0226,268
+Skarmory,0227,269
+Houndour,0228,270
+Houndoom,0229,271
+Kingdra,0230,272
+Phanpy,0231,273
+Donphan,0232,274
+Porygon2,0233,275
+Stantler,0234,276
+Smeargle,0235,277
+Tyrogue,0236,278
+Hitmontop,0237,279
+Smoochum,0238,280
+Elekid,0239,281
+Magby,0240,282
+Miltank,0241,283
+Blissey,0242,284
+Raikou,0243,285
+Entei,0244,286
+Suicune,0245,287
+Larvitar,0246,288
+Pupitar,0247,289
+Tyranitar,0248,290
+Lugia,0249,291
+Ho-Oh,0250,292
+Celebi,0251,293
+Treecko,0252,294
+Grovyle,0253,295
+Sceptile,0254,296
+Torchic,0255,297
+Combusken,0256,298
+Blaziken,0257,299
+Mudkip,0258,300
+Marshtomp,0259,301
+Swampert,0260,302
+Poochyena,0261,303
+Mightyena,0262,304
+Zigzagoon,0263,305
+Zigzagoon - Galarian Form,0263,306
+Linoone,0264,307
+Linoone - Galarian Form,0264,308
+Wurmple,0265,309
+Silcoon,0266,310
+Beautifly,0267,311
+Cascoon,0268,312
+Dustox,0269,313
+Lotad,0270,314
+Lombre,0271,315
+Ludicolo,0272,316
+Seedot,0273,317
+Nuzleaf,0274,318
+Shiftry,0275,319
+Taillow,0276,320
+Swellow,0277,321
+Wingull,0278,322
+Pelipper,0279,323
+Ralts,0280,324
+Kirlia,0281,325
+Gardevoir,0282,326
+Surskit,0283,327
+Masquerain,0284,328
+Shroomish,0285,329
+Breloom,0286,330
+Slakoth,0287,331
+Vigoroth,0288,332
+Slaking,0289,333
+Nincada,0290,334
+Ninjask,0291,335
+Shedinja,0292,336
+Whismur,0293,337
+Loudred,0294,338
+Exploud,0295,339
+Makuhita,0296,340
+Hariyama,0297,341
+Azurill,0298,342
+Nosepass,0299,343
+Skitty,0300,344
+Delcatty,0301,345
+Sableye,0302,346
+Mawile,0303,347
+Aron,0304,348
+Lairon,0305,349
+Aggron,0306,350
+Meditite,0307,351
+Medicham,0308,352
+Electrike,0309,353
+Manectric,0310,354
+Plusle,0311,355
+Minun,0312,356
+Volbeat,0313,357
+Illumise,0314,358
+Roselia,0315,359
+Gulpin,0316,360
+Swalot,0317,361
+Carvanha,0318,362
+Sharpedo,0319,363
+Wailmer,0320,364
+Wailord,0321,365
+Numel,0322,366
+Camerupt,0323,367
+Torkoal,0324,368
+Spoink,0325,369
+Grumpig,0326,370
+Spinda,0327,371
+Trapinch,0328,372
+Vibrava,0329,373
+Flygon,0330,374
+Cacnea,0331,375
+Cacturne,0332,376
+Swablu,0333,377
+Altaria,0334,378
+Zangoose,0335,379
+Seviper,0336,380
+Lunatone,0337,381
+Solrock,0338,382
+Barboach,0339,383
+Whiscash,0340,384
+Corphish,0341,385
+Crawdaunt,0342,386
+Baltoy,0343,387
+Claydol,0344,388
+Lileep,0345,389
+Cradily,0346,390
+Anorith,0347,391
+Armaldo,0348,392
+Feebas,0349,393
+Milotic,0350,394
+Castform - Normal,0351,395
+Castform - Sunny Form,0351,396
+Castform - Rainy Form,0351,397
+Castform - Snowy Form,0351,398
+Kecleon,0352,399
+Shuppet,0353,400
+Banette,0354,401
+Duskull,0355,402
+Dusclops,0356,403
+Tropius,0357,404
+Chimecho,0358,405
+Absol,0359,406
+Wynaut,0360,407
+Snorunt,0361,408
+Glalie,0362,409
+Spheal,0363,410
+Sealeo,0364,411
+Walrein,0365,412
+Clamperl,0366,413
+Huntail,0367,414
+Gorebyss,0368,415
+Relicanth,0369,416
+Luvdisc,0370,417
+Bagon,0371,418
+Shelgon,0372,419
+Salamence,0373,420
+Beldum,0374,421
+Metang,0375,422
+Metagross,0376,423
+Regirock,0377,424
+Regice,0378,425
+Registeel,0379,426
+Latias,0380,427
+Latios,0381,428
+Kyogre,0382,429
+Groudon,0383,430
+Rayquaza,0384,431
+Jirachi,0385,432
+Deoxys - Normal Forme,0386,433
+Deoxys - Attack Forme,0386,434
+Deoxys - Defense Forme,0386,435
+Deoxys - Speed Forme,0386,436
+Turtwig,0387,437
+Grotle,0388,438
+Torterra,0389,439
+Chimchar,0390,440
+Monferno,0391,441
+Infernape,0392,442
+Piplup,0393,443
+Prinplup,0394,444
+Empoleon,0395,445
+Starly,0396,446
+Staravia,0397,447
+Staraptor,0398,448
+Bidoof,0399,449
+Bibarel,0400,450
+Kricketot,0401,451
+Kricketune,0402,452
+Shinx,0403,453
+Luxio,0404,454
+Luxray,0405,455
+Budew,0406,456
+Roserade,0407,457
+Cranidos,0408,458
+Rampardos,0409,459
+Shieldon,0410,460
+Bastiodon,0411,461
+Burmy - Plant Cloak,0412,462
+Burmy - Sandy Cloak,0412,463
+Burmy - Trash Cloak,0412,464
+Wormadam - Plant Cloak,0413,465
+Wormadam - Sandy Cloak,0413,466
+Wormadam - Trash Cloak,0413,467
+Mothim,0414,468
+Combee,0415,469
+Vespiquen,0416,470
+Pachirisu,0417,471
+Buizel,0418,472
+Floatzel,0419,473
+Cherubi,0420,474
+Cherrim - Overcast Form,0421,475
+Cherrim - Sunshine Form,0421,476
+Shellos - West Sea,0422,477
+Shellos - East Sea,0422,478
+Gastrodon - West Sea,0423,479
+Gastrodon - East Sea,0423,480
+Ambipom,0424,481
+Drifloon,0425,482
+Drifblim,0426,483
+Buneary,0427,484
+Lopunny,0428,485
+Mismagius,0429,486
+Honchkrow,0430,487
+Glameow,0431,488
+Purugly,0432,489
+Chingling,0433,490
+Stunky,0434,491
+Skuntank,0435,492
+Bronzor,0436,493
+Bronzong,0437,494
+Bonsly,0438,495
+Mime Jr.,0439,496
+Happiny,0440,497
+Chatot,0441,498
+Spiritomb,0442,499
+Gible,0443,500
+Gabite,0444,501
+Garchomp,0445,502
+Munchlax,0446,503
+Riolu,0447,504
+Lucario,0448,505
+Hippopotas,0449,506
+Hippowdon,0450,507
+Skorupi,0451,508
+Drapion,0452,509
+Croagunk,0453,510
+Toxicroak,0454,511
+Carnivine,0455,512
+Finneon,0456,513
+Lumineon,0457,514
+Mantyke,0458,515
+Snover,0459,516
+Abomasnow,0460,517
+Weavile,0461,518
+Magnezone,0462,519
+Lickilicky,0463,520
+Rhyperior,0464,521
+Tangrowth,0465,522
+Electivire,0466,523
+Magmortar,0467,524
+Togekiss,0468,525
+Yanmega,0469,526
+Leafeon,0470,527
+Glaceon,0471,528
+Gliscor,0472,529
+Mamoswine,0473,530
+Porygon-Z,0474,531
+Gallade,0475,532
+Probopass,0476,533
+Dusknoir,0477,534
+Froslass,0478,535
+Rotom,0479,536
+Rotom - Heat Rotom,0479,537
+Rotom - Wash Rotom,0479,538
+Rotom - Frost Rotom,0479,539
+Rotom - Fan Rotom,0479,540
+Rotom - Mow Rotom,0479,541
+Uxie,0480,542
+Mesprit,0481,543
+Azelf,0482,544
+Dialga,0483,545
+Dialga - Origin Forme,0483,546
+Palkia,0484,547
+Palkia - Origin Forme,0484,548
+Heatran,0485,549
+Regigigas,0486,550
+Giratina - Altered Forme,0487,551
+Giratina - Origin Forme,0487,552
+Cresselia,0488,553
+Phione,0489,554
+Manaphy,0490,555
+Darkrai,0491,556
+Shaymin - Land Forme,0492,557
+Shaymin - Sky Forme,0492,558
+Arceus,0493,559
+Victini,0494,560
+Snivy,0495,561
+Servine,0496,562
+Serperior,0497,563
+Tepig,0498,564
+Pignite,0499,565
+Emboar,0500,566
+Oshawott,0501,567
+Dewott,0502,568
+Samurott,0503,569
+Samurott - Hisuian Form,0503,570
+Patrat,0504,571
+Watchog,0505,572
+Lillipup,0506,573
+Herdier,0507,574
+Stoutland,0508,575
+Purrloin,0509,576
+Liepard,0510,577
+Pansage,0511,578
+Simisage,0512,579
+Pansear,0513,580
+Simisear,0514,581
+Panpour,0515,582
+Simipour,0516,583
+Munna,0517,584
+Musharna,0518,585
+Pidove,0519,586
+Tranquill,0520,587
+Unfezant,0521,588
+Blitzle,0522,589
+Zebstrika,0523,590
+Roggenrola,0524,591
+Boldore,0525,592
+Gigalith,0526,593
+Woobat,0527,594
+Swoobat,0528,595
+Drilbur,0529,596
+Excadrill,0530,597
+Audino,0531,598
+Timburr,0532,599
+Gurdurr,0533,600
+Conkeldurr,0534,601
+Tympole,0535,602
+Palpitoad,0536,603
+Seismitoad,0537,604
+Throh,0538,605
+Sawk,0539,606
+Sewaddle,0540,607
+Swadloon,0541,608
+Leavanny,0542,609
+Venipede,0543,610
+Whirlipede,0544,611
+Scolipede,0545,612
+Cottonee,0546,613
+Whimsicott,0547,614
+Petilil,0548,615
+Lilligant,0549,616
+Lilligant - Hisuian Form,0549,617
+Basculin - Red-Striped Form,0550,618
+Basculin - Blue-Striped Form,0550,619
+Basculin - White-Striped Form,0550,620
+Sandile,0551,621
+Krokorok,0552,622
+Krookodile,0553,623
+Darumaka,0554,624
+Darumaka - Galarian Form,0554,625
+Darmanitan - Standard Mode,0555,626
+Darmanitan - Zen Mode,0555,627
+Darmanitan - Galarian Form,0555,628
+Darmanitan - Zen Mode (Galarian Form),0555,629
+Maractus,0556,630
+Dwebble,0557,631
+Crustle,0558,632
+Scraggy,0559,633
+Scrafty,0560,634
+Sigilyph,0561,635
+Yamask,0562,636
+Yamask - Galarian Form,0562,637
+Cofagrigus,0563,638
+Tirtouga,0564,639
+Carracosta,0565,640
+Archen,0566,641
+Archeops,0567,642
+Trubbish,0568,643
+Garbodor,0569,644
+Zorua,0570,645
+Zorua - Hisuian Form,0570,646
+Zoroark,0571,647
+Zoroark - Hisuian Form,0571,648
+Minccino,0572,649
+Cinccino,0573,650
+Gothita,0574,651
+Gothorita,0575,652
+Gothitelle,0576,653
+Solosis,0577,654
+Duosion,0578,655
+Reuniclus,0579,656
+Ducklett,0580,657
+Swanna,0581,658
+Vanillite,0582,659
+Vanillish,0583,660
+Vanilluxe,0584,661
+Deerling - Spring Form,0585,662
+Deerling - Summer Form,0585,663
+Deerling - Autumn Form,0585,664
+Deerling - Winter Form,0585,665
+Sawsbuck - Spring Form,0586,666
+Sawsbuck - Summer Form,0586,667
+Sawsbuck - Autumn Form,0586,668
+Sawsbuck - Winter Form,0586,669
+Emolga,0587,670
+Karrablast,0588,671
+Escavalier,0589,672
+Foongus,0590,673
+Amoonguss,0591,674
+Frillish,0592,675
+Jellicent,0593,676
+Alomomola,0594,677
+Joltik,0595,678
+Galvantula,0596,679
+Ferroseed,0597,680
+Ferrothorn,0598,681
+Klink,0599,682
+Klang,0600,683
+Klinklang,0601,684
+Tynamo,0602,685
+Eelektrik,0603,686
+Eelektross,0604,687
+Elgyem,0605,688
+Beheeyem,0606,689
+Litwick,0607,690
+Lampent,0608,691
+Chandelure,0609,692
+Axew,0610,693
+Fraxure,0611,694
+Haxorus,0612,695
+Cubchoo,0613,696
+Beartic,0614,697
+Cryogonal,0615,698
+Shelmet,0616,699
+Accelgor,0617,700
+Stunfisk,0618,701
+Stunfisk - Galarian Form,0618,702
+Mienfoo,0619,703
+Mienshao,0620,704
+Druddigon,0621,705
+Golett,0622,706
+Golurk,0623,707
+Pawniard,0624,708
+Bisharp,0625,709
+Bouffalant,0626,710
+Rufflet,0627,711
+Braviary,0628,712
+Braviary - Hisuian Form,0628,713
+Vullaby,0629,714
+Mandibuzz,0630,715
+Heatmor,0631,716
+Durant,0632,717
+Deino,0633,718
+Zweilous,0634,719
+Hydreigon,0635,720
+Larvesta,0636,721
+Volcarona,0637,722
+Cobalion,0638,723
+Terrakion,0639,724
+Virizion,0640,725
+Tornadus - Incarnate Forme,0641,726
+Tornadus - Therian Forme,0641,727
+Thundurus - Incarnate Forme,0642,728
+Thundurus - Therian Forme,0642,729
+Reshiram,0643,730
+Zekrom,0644,731
+Landorus - Incarnate Forme,0645,732
+Landorus - Therian Forme,0645,733
+Kyurem,0646,734
+Kyurem - White Kyurem,0646,735
+Kyurem - Black Kyurem,0646,736
+Keldeo - Ordinary Form,0647,737
+Keldeo - Resolute Form,0647,738
+Meloetta - Aria Forme,0648,739
+Meloetta - Pirouette Forme,0648,740
+Genesect,0649,741
+Genesect - Douse Drive,0649,742
+Genesect - Shock Drive,0649,743
+Genesect - Burn Drive,0649,744
+Genesect - Chill Drive,0649,745
+Chespin,0650,746
+Quilladin,0651,747
+Chesnaught,0652,748
+Fennekin,0653,749
+Braixen,0654,750
+Delphox,0655,751
+Froakie,0656,752
+Frogadier,0657,753
+Greninja,0658,754
+Bunnelby,0659,755
+Diggersby,0660,756
+Fletchling,0661,757
+Fletchinder,0662,758
+Talonflame,0663,759
+Scatterbug,0664,760
+Spewpa,0665,761
+Vivillon - Meadow Pattern,0666,762
+Litleo,0667,763
+Pyroar,0668,764
+Flabébé - Red Flower,0669,765
+Flabébé - Yellow Flower,0669,766
+Flabébé - Orange Flower,0669,767
+Flabébé - Blue Flower,0669,768
+Flabébé - White Flower,0669,769
+Floette - Red Flower,0670,770
+Floette - Yellow Flower,0670,771
+Floette - Orange Flower,0670,772
+Floette - Blue Flower,0670,773
+Floette - White Flower,0670,774
+Floette - Eternal Flower,0670,775
+Florges - Red Flower,0671,776
+Florges - Yellow Flower,0671,777
+Florges - Orange Flower,0671,778
+Florges - Blue Flower,0671,779
+Florges - White Flower,0671,780
+Skiddo,0672,781
+Gogoat,0673,782
+Pancham,0674,783
+Pangoro,0675,784
+Furfrou - Natural Form,0676,785
+Espurr,0677,786
+Meowstic - Male,0678,787
+Meowstic - Female,0678,788
+Honedge,0679,789
+Doublade,0680,790
+Aegislash - Shield Forme,0681,791
+Aegislash - Blade Forme,0681,792
+Spritzee,0682,793
+Aromatisse,0683,794
+Swirlix,0684,795
+Slurpuff,0685,796
+Inkay,0686,797
+Malamar,0687,798
+Binacle,0688,799
+Barbaracle,0689,800
+Skrelp,0690,801
+Dragalge,0691,802
+Clauncher,0692,803
+Clawitzer,0693,804
+Helioptile,0694,805
+Heliolisk,0695,806
+Tyrunt,0696,807
+Tyrantrum,0697,808
+Amaura,0698,809
+Aurorus,0699,810
+Sylveon,0700,811
+Hawlucha,0701,812
+Dedenne,0702,813
+Carbink,0703,814
+Goomy,0704,815
+Sliggoo,0705,816
+Sliggoo - Hisuian Form,0705,817
+Goodra,0706,818
+Goodra - Hisuian Form,0706,819
+Klefki,0707,820
+Phantump,0708,821
+Trevenant,0709,822
+Pumpkaboo,0710,823
+Gourgeist,0711,824
+Bergmite,0712,825
+Avalugg,0713,826
+Avalugg - Hisuian Form,0713,827
+Noibat,0714,828
+Noivern,0715,829
+Xerneas - Neutral Mode,0716,830
+Xerneas - Active Mode,0716,831
+Yveltal,0717,832
+Zygarde - 50% Forme,0718,833
+Zygarde - 10% Forme,0718,834
+Zygarde - Complete Forme,0718,835
+Diancie,0719,836
+Hoopa - Hoopa Confined,0720,837
+Hoopa - Hoopa Unbound,0720,838
+Volcanion,0721,839
+Rowlet,0722,840
+Dartrix,0723,841
+Decidueye,0724,842
+Decidueye - Hisuian Form,0724,843
+Litten,0725,844
+Torracat,0726,845
+Incineroar,0727,846
+Popplio,0728,847
+Brionne,0729,848
+Primarina,0730,849
+Pikipek,0731,850
+Trumbeak,0732,851
+Toucannon,0733,852
+Yungoos,0734,853
+Gumshoos,0735,854
+Grubbin,0736,855
+Charjabug,0737,856
+Vikavolt,0738,857
+Crabrawler,0739,858
+Crabominable,0740,859
+Oricorio - Baile Style,0741,860
+Oricorio - Pom-Pom Style,0741,861
+Oricorio - Pa’u Style,0741,862
+Oricorio - Sensu Style,0741,863
+Cutiefly,0742,864
+Ribombee,0743,865
+Rockruff,0744,866
+Lycanroc - Midday Form,0745,867
+Lycanroc - Midnight Form,0745,868
+Lycanroc - Dusk Form,0745,869
+Wishiwashi - Solo Form,0746,870
+Wishiwashi - School Form,0746,871
+Mareanie,0747,872
+Toxapex,0748,873
+Mudbray,0749,874
+Mudsdale,0750,875
+Dewpider,0751,876
+Araquanid,0752,877
+Fomantis,0753,878
+Lurantis,0754,879
+Morelull,0755,880
+Shiinotic,0756,881
+Salandit,0757,882
+Salazzle,0758,883
+Stufful,0759,884
+Bewear,0760,885
+Bounsweet,0761,886
+Steenee,0762,887
+Tsareena,0763,888
+Comfey,0764,889
+Oranguru,0765,890
+Passimian,0766,891
+Wimpod,0767,892
+Golisopod,0768,893
+Sandygast,0769,894
+Palossand,0770,895
+Pyukumuku,0771,896
+Type: Null,0772,897
+Silvally - Type: Normal,0773,898
+Minior - Meteor Form,0774,899
+Minior - Red Core,0774,900
+Komala,0775,901
+Turtonator,0776,902
+Togedemaru,0777,903
+Mimikyu - Disguised Form,0778,904
+Mimikyu - Busted Form,0778,905
+Bruxish,0779,906
+Drampa,0780,907
+Dhelmise,0781,908
+Jangmo-o,0782,909
+Hakamo-o,0783,910
+Kommo-o,0784,911
+Tapu Koko,0785,912
+Tapu Lele,0786,913
+Tapu Bulu,0787,914
+Tapu Fini,0788,915
+Cosmog,0789,916
+Cosmoem,0790,917
+Solgaleo,0791,918
+Lunala,0792,919
+Nihilego,0793,920
+Buzzwole,0794,921
+Pheromosa,0795,922
+Xurkitree,0796,923
+Celesteela,0797,924
+Kartana,0798,925
+Guzzlord,0799,926
+Necrozma,0800,927
+Necrozma - Dusk Mane,0800,928
+Necrozma - Dawn Wings,0800,929
+Magearna,0801,930
+Marshadow,0802,931
+Poipole,0803,932
+Naganadel,0804,933
+Stakataka,0805,934
+Blacephalon,0806,935
+Zeraora,0807,936
+Meltan,0808,937
+Melmetal,0809,938
+Grookey,0810,939
+Thwackey,0811,940
+Rillaboom,0812,941
+Scorbunny,0813,942
+Raboot,0814,943
+Cinderace,0815,944
+Sobble,0816,945
+Drizzile,0817,946
+Inteleon,0818,947
+Skwovet,0819,948
+Greedent,0820,949
+Rookidee,0821,950
+Corvisquire,0822,951
+Corviknight,0823,952
+Blipbug,0824,953
+Dottler,0825,954
+Orbeetle,0826,955
+Nickit,0827,956
+Thievul,0828,957
+Gossifleur,0829,958
+Eldegoss,0830,959
+Wooloo,0831,960
+Dubwool,0832,961
+Chewtle,0833,962
+Drednaw,0834,963
+Yamper,0835,964
+Boltund,0836,965
+Rolycoly,0837,966
+Carkol,0838,967
+Coalossal,0839,968
+Applin,0840,969
+Flapple,0841,970
+Appletun,0842,971
+Silicobra,0843,972
+Sandaconda,0844,973
+Cramorant,0845,974
+Cramorant - Gulping Form,0845,975
+Cramorant - Gorging Form,0845,976
+Arrokuda,0846,977
+Barraskewda,0847,978
+Toxel,0848,979
+Toxtricity - Amped Form,0849,980
+Toxtricity - Low Key Form,0849,981
+Sizzlipede,0850,982
+Centiskorch,0851,983
+Clobbopus,0852,984
+Grapploct,0853,985
+Sinistea,0854,986
+Polteageist,0855,987
+Hatenna,0856,988
+Hattrem,0857,989
+Hatterene,0858,990
+Impidimp,0859,991
+Morgrem,0860,992
+Grimmsnarl,0861,993
+Obstagoon,0862,994
+Perrserker,0863,995
+Cursola,0864,996
+Sirfetch'd,0865,997
+Mr. Rime,0866,998
+Runerigus,0867,999
+Milcery,0868,1000
+Alcremie - Vanilla Cream,0869,1001
+Falinks,0870,1002
+Pincurchin,0871,1003
+Snom,0872,1004
+Frosmoth,0873,1005
+Stonjourner,0874,1006
+Eiscue - Ice Face,0875,1007
+Eiscue - Noice Face,0875,1008
+Indeedee - Male,0876,1009
+Indeedee - Female,0876,1010
+Morpeko - Full Belly Mode,0877,1011
+Morpeko - Hangry Mode,0877,1012
+Cufant,0878,1013
+Copperajah,0879,1014
+Dracozolt,0880,1015
+Arctozolt,0881,1016
+Dracovish,0882,1017
+Arctovish,0883,1018
+Duraludon,0884,1019
+Dreepy,0885,1020
+Drakloak,0886,1021
+Dragapult,0887,1022
+Zacian - Hero of Many Battles,0888,1023
+Zacian - Crowned Sword,0888,1024
+Zamazenta - Hero of Many Battles,0889,1025
+Zamazenta - Crowned Shield,0889,1026
+Eternatus,0890,1027
+Kubfu,0891,1028
+Urshifu - Single Strike Style,0892,1029
+Urshifu - Rapid Strike Style,0892,1030
+Zarude,0893,1031
+Regieleki,0894,1032
+Regidrago,0895,1033
+Glastrier,0896,1034
+Spectrier,0897,1035
+Calyrex,0898,1036
+Calyrex - Ice Rider,0898,1037
+Calyrex - Shadow Rider,0898,1038
+Wyrdeer,0899,1039
+Kleavor,0900,1040
+Ursaluna,0901,1041
+Ursaluna - Bloodmoon,0901,1042
+Basculegion - Male,0902,1043
+Basculegion - Female,0902,1044
+Sneasler,0903,1045
+Overqwil,0904,1046
+Enamorus - Incarnate Forme,0905,1047
+Enamorus - Therian Forme,0905,1048
+Sprigatito,0906,1049
+Floragato,0907,1050
+Meowscarada,0908,1051
+Fuecoco,0909,1052
+Crocalor,0910,1053
+Skeledirge,0911,1054
+Quaxly,0912,1055
+Quaxwell,0913,1056
+Quaquaval,0914,1057
+Lechonk,0915,1058
+Oinkologne - Male,0916,1059
+Oinkologne - Female,0916,1060
+Tarountula,0917,1061
+Spidops,0918,1062
+Nymble,0919,1063
+Lokix,0920,1064
+Pawmi,0921,1065
+Pawmo,0922,1066
+Pawmot,0923,1067
+Tandemaus,0924,1068
+Maushold - Family of Three,0925,1069
+Maushold - Family of Four,0925,1070
+Fidough,0926,1071
+Dachsbun,0927,1072
+Smoliv,0928,1073
+Dolliv,0929,1074
+Arboliva,0930,1075
+Squawkabilly - Green Plumage,0931,1076
+Squawkabilly - Blue Plumage,0931,1077
+Squawkabilly - Yellow Plumage,0931,1078
+Squawkabilly - White Plumage,0931,1079
+Nacli,0932,1080
+Naclstack,0933,1081
+Garganacl,0934,1082
+Charcadet,0935,1083
+Armarouge,0936,1084
+Ceruledge,0937,1085
+Tadbulb,0938,1086
+Bellibolt,0939,1087
+Wattrel,0940,1088
+Kilowattrel,0941,1089
+Maschiff,0942,1090
+Mabosstiff,0943,1091
+Shroodle,0944,1092
+Grafaiai,0945,1093
+Bramblin,0946,1094
+Brambleghast,0947,1095
+Toedscool,0948,1096
+Toedscruel,0949,1097
+Klawf,0950,1098
+Capsakid,0951,1099
+Scovillain,0952,1100
+Rellor,0953,1101
+Rabsca,0954,1102
+Flittle,0955,1103
+Espathra,0956,1104
+Tinkatink,0957,1105
+Tinkatuff,0958,1106
+Tinkaton,0959,1107
+Wiglett,0960,1108
+Wugtrio,0961,1109
+Bombirdier,0962,1110
+Finizen,0963,1111
+Palafin - Zero Form,0964,1112
+Palafin - Hero Form,0964,1113
+Varoom,0965,1114
+Revavroom,0966,1115
+Cyclizar,0967,1116
+Orthworm,0968,1117
+Glimmet,0969,1118
+Glimmora,0970,1119
+Greavard,0971,1120
+Houndstone,0972,1121
+Flamigo,0973,1122
+Cetoddle,0974,1123
+Cetitan,0975,1124
+Veluza,0976,1125
+Dondozo,0977,1126
+Tatsugiri - Curly Form,0978,1127
+Tatsugiri - Droopy Form,0978,1128
+Tatsugiri - Stretchy Form,0978,1129
+Annihilape,0979,1130
+Clodsire,0980,1131
+Farigiraf,0981,1132
+Dudunsparce - Two-Segment Form,0982,1133
+Dudunsparce - Three-Segment Form,0982,1134
+Kingambit,0983,1135
+Great Tusk,0984,1136
+Scream Tail,0985,1137
+Brute Bonnet,0986,1138
+Flutter Mane,0987,1139
+Slither Wing,0988,1140
+Sandy Shocks,0989,1141
+Iron Treads,0990,1142
+Iron Bundle,0991,1143
+Iron Hands,0992,1144
+Iron Jugulis,0993,1145
+Iron Moth,0994,1146
+Iron Thorns,0995,1147
+Frigibax,0996,1148
+Arctibax,0997,1149
+Baxcalibur,0998,1150
+Gimmighoul - Chest Form,0999,1151
+Gimmighoul - Roaming Form,0999,1152
+Gholdengo,1000,1153
+Wo-Chien,1001,1154
+Chien-Pao,1002,1155
+Ting-Lu,1003,1156
+Chi-Yu,1004,1157
+Roaring Moon,1005,1158
+Iron Valiant,1006,1159
+Koraidon - Apex Build,1007,1160
+Miraidon - Ultimate Mode,1008,1161
+Walking Wake,1009,1162
+Iron Leaves,1010,1163
+Dipplin,1011,1164
+Poltchageist,1012,1165
+Sinistcha,1013,1166
+Okidogi,1014,1167
+Munkidori,1015,1168
+Fezandipiti,1016,1169
+Ogerpon - Teal Mask,1017,1170
+Ogerpon - Wellspring Mask,1017,1171
+Ogerpon - Hearthflame Mask,1017,1172
+Ogerpon - Cornerstone Mask,1017,1173
+Archaludon,1018,1174
+Hydrapple,1019,1175
+Gouging Fire,1020,1176
+Raging Bolt,1021,1177
+Iron Boulder,1022,1178
+Iron Crown,1023,1179
+Terapagos - Normal Form,1024,1180
+Terapagos - Terastal Form,1024,1181
+Pecharunt,1025,1182
+Browt,????,1183
+Pombon,????,1184
+Gecqua,????,1185

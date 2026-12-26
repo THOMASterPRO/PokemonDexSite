@@ -1,0 +1,21 @@
+# Pokemon Card Binder
+
+A small, dependency-free localhost site for browsing `pokemon_card_order.csv` as a virtual two-page binder.
+
+## Run it
+
+On Windows, double-click `start.bat`. It starts the local server at <http://localhost:8765> and opens the binder in your browser. Keep the command window open while browsing; press `Ctrl+C` there to stop the server.
+
+Alternatively, open PowerShell in this folder and run:
+
+```powershell
+python -m http.server 8765 --bind 127.0.0.1
+```
+
+Then visit <http://localhost:8765>.
+
+The site starts with 3 rows by 3 columns on each page. Change either setting to adjust the pockets per page. Cards fill left to right across each row, then continue from the left page to the right page. Each pocket shows a sprite above the Pokémon name, with its pocket and page location directly below. Sprites load from the [PokeAPI sprite repository](https://github.com/PokeAPI/sprites) by National Pokédex number, so alternate forms sharing a number use the same species sprite. Internet access is needed for images; missing official artwork falls back to the standard sprite. Entries without an assigned Pokédex number show a placeholder. Use the spread buttons to flip through the binder, the page jump field to open the spread containing a specific page, or search by Pokémon/form name, Pokédex number, or card order.
+
+## Deploy to GitHub Pages
+
+The included `.github/workflows/pages.yml` deploys the static site whenever a commit is pushed to `main`. In the repository settings, open **Pages** and set the build and deployment source to **GitHub Actions**. The workflow publishes the files in the repository root; no build step or package install is required.
