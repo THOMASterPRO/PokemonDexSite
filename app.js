@@ -85,12 +85,8 @@ function getSlotsPerPage() {
   return getRowsPerPage() * getColumnsPerPage();
 }
 
-function getSlotsPerSpread() {
-  return getSlotsPerPage() * 2;
-}
-
 function getSpreadCount() {
-  return Math.ceil(collection.length / getSlotsPerSpread());
+  return Math.ceil((getPageCount() + 1) / 2);
 }
 
 function getPageCount() {
@@ -182,12 +178,19 @@ function renderPage(grid, entries, pageNumber, rows, columns) {
   grid.style.setProperty("--sprite-size", `${Math.max(24, 58 - denseRows * 10)}px`);
   grid.style.setProperty("--card-name-size", `${Math.max(10, 15.5 - denseRows * 1.5)}px`);
 
+  const label = grid === elements.leftGrid ? elements.leftPageLabel : elements.rightPageLabel;
+  const range = grid === elements.leftGrid ? elements.leftPageRange : elements.rightPageRange;
+  grid.closest(".binder-page").classList.toggle("inside-cover", pageNumber === null);
+  if (pageNumber === null) {
+    label.textContent = "Inside cover";
+    range.textContent = "";
+    return;
+  }
+
   for (let index = 0; index < rows * columns; index += 1) {
     grid.append(createPocket(entries[index], index + 1, pageNumber));
   }
 
-  const label = grid === elements.leftGrid ? elements.leftPageLabel : elements.rightPageLabel;
-  const range = grid === elements.leftGrid ? elements.leftPageRange : elements.rightPageRange;
   label.textContent = `Page ${pageNumber}`;
   range.textContent = formatRange(entries);
 }
@@ -198,29 +201,28 @@ function renderSpread() {
   const rows = getRowsPerPage();
   const columns = getColumnsPerPage();
   const slotsPerPage = rows * columns;
-  const slotsPerSpread = slotsPerPage * 2;
   const spreadCount = getSpreadCount();
   spreadIndex = Math.min(spreadIndex, spreadCount - 1);
-  const firstIndex = spreadIndex * slotsPerSpread;
-  const leftEntries = collection.slice(firstIndex, firstIndex + slotsPerPage);
-  const rightEntries = collection.slice(firstIndex + slotsPerPage, firstIndex + slotsPerSpread);
-  const firstCard = collection[firstIndex]?.cardOrder ?? 0;
-  const lastCard = collection[Math.min(firstIndex + slotsPerSpread, collection.length) - 1]?.cardOrder ?? 0;
+  const leftPageNumber = spreadIndex === 0 ? null : spreadIndex * 2;
+  const rightPageNumber = spreadIndex === 0 ? 1 : leftPageNumber + 1;
+  const leftStart = leftPageNumber === null ? 0 : (leftPageNumber - 1) * slotsPerPage;
+  const rightStart = (rightPageNumber - 1) * slotsPerPage;
+  const leftEntries = leftPageNumber === null
+    ? []
+    : collection.slice(leftStart, leftStart + slotsPerPage);
+  const rightEntries = collection.slice(rightStart, rightStart + slotsPerPage);
+  const firstCard = (leftEntries[0] ?? rightEntries[0])?.cardOrder ?? 0;
+  const lastEntries = rightEntries.length > 0 ? rightEntries : leftEntries;
+  const lastCard = lastEntries[lastEntries.length - 1]?.cardOrder ?? 0;
 
-  renderPage(elements.leftGrid, leftEntries, spreadIndex * 2 + 1, rows, columns);
-  renderPage(
-    elements.rightGrid,
-    rightEntries,
-    spreadIndex * 2 + 2,
-    rows,
-    columns
-  );
+  renderPage(elements.leftGrid, leftEntries, leftPageNumber, rows, columns);
+  renderPage(elements.rightGrid, rightEntries, rightPageNumber, rows, columns);
 
   elements.spreadLabel.textContent = `Spread ${spreadIndex + 1} of ${spreadCount}`;
   elements.spreadRange.textContent = `Cards ${firstCard}–${lastCard}`;
   elements.collectionCount.textContent = `${collection.length.toLocaleString()} checklist entries`;
   elements.pageJumpInput.max = String(getPageCount());
-  elements.pageJumpInput.value = String(spreadIndex * 2 + 1);
+  elements.pageJumpInput.value = String(leftPageNumber ?? rightPageNumber);
   elements.pageCountHint.textContent = `of ${getPageCount()} pages`;
   elements.previousButton.disabled = spreadIndex === 0;
   elements.nextButton.disabled = spreadIndex >= spreadCount - 1;
@@ -240,7 +242,8 @@ function findEntry(query) {
 function goToEntry(entry) {
   const index = collection.indexOf(entry);
   if (index < 0) return;
-  spreadIndex = Math.floor(index / getSlotsPerSpread());
+  const pageNumber = Math.floor(index / getSlotsPerPage()) + 1;
+  spreadIndex = Math.floor(pageNumber / 2);
   renderSpread();
 }
 
@@ -318,7 +321,7 @@ elements.pageJumpForm.addEventListener("submit", (event) => {
     return;
   }
 
-  spreadIndex = Math.floor((pageNumber - 1) / 2);
+  spreadIndex = Math.floor(pageNumber / 2);
   renderSpread();
   elements.pageJumpInput.value = String(pageNumber);
   setStatus(`Opened page ${pageNumber} in spread ${spreadIndex + 1} of ${getSpreadCount()}.`);
