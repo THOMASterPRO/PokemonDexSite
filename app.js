@@ -12,6 +12,7 @@ const elements = {
   pageJumpInput: document.querySelector("#page-jump-input"),
   pageJumpButton: document.querySelector("#page-jump-button"),
   pageCountHint: document.querySelector("#page-count-hint"),
+  generationButtons: document.querySelectorAll("[data-generation]"),
   spreadLabel: document.querySelector("#spread-label"),
   spreadRange: document.querySelector("#spread-range"),
   leftPageLabel: document.querySelector("#left-page-label"),
@@ -23,6 +24,7 @@ const elements = {
   rightGrid: document.querySelector("#right-grid")
 };
 
+const generationStarts = [1, 152, 252, 387, 494, 650, 722, 810, 906];
 let collection = [];
 let spreadIndex = 0;
 
@@ -247,6 +249,21 @@ function goToEntry(entry) {
   renderSpread();
 }
 
+function goToGeneration(generation) {
+  const firstDexNumber = generationStarts[generation - 1];
+  const entryIndex = collection.findIndex((entry) => Number(entry.pokedexNumber) >= firstDexNumber);
+  if (entryIndex < 0) {
+    setStatus(`Generation ${generation} is not present in the checklist.`, true);
+    return;
+  }
+
+  const pageNumber = Math.floor(entryIndex / getSlotsPerPage()) + 1;
+  spreadIndex = Math.floor(pageNumber / 2);
+  renderSpread();
+  elements.pageJumpInput.value = String(pageNumber);
+  setStatus(`Opened Generation ${generation} at ${collection[entryIndex].name}.`);
+}
+
 async function loadCollection() {
   try {
     const response = await fetch("./pokemon_card_order.csv", { cache: "no-store" });
@@ -278,6 +295,9 @@ async function loadCollection() {
     elements.nextButton.disabled = false;
     elements.pageJumpInput.disabled = false;
     elements.pageJumpButton.disabled = false;
+    elements.generationButtons.forEach((button) => {
+      button.disabled = false;
+    });
     setStatus(`Showing the full collection in checklist order. ${collection.length.toLocaleString()} entries loaded.`);
     renderSpread();
   } catch (error) {
@@ -285,6 +305,12 @@ async function loadCollection() {
     setStatus(error instanceof Error ? error.message : "The checklist could not be loaded.", true);
   }
 }
+
+elements.generationButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    goToGeneration(Number(button.dataset.generation));
+  });
+});
 
 elements.rowsSelect.addEventListener("change", () => {
   spreadIndex = 0;

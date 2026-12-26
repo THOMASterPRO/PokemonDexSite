@@ -9,7 +9,8 @@
     <script src="./app.js" defer></script>
   </head>
   <body>
-    <main class="app-shell">
+    <div class="app-layout">
+      <main class="app-shell">
       <header class="topbar">
         <div class="brand">
           <div class="brand-mark" aria-hidden="true">N</div>
@@ -54,25 +55,40 @@
 
       <p class="status" id="status" role="status" aria-live="polite">Loading the checklist…</p>
 
-      <section class="binder-wrap" aria-label="Two-page virtual binder">
-        <div class="binder" id="binder">
-          <section class="binder-page" aria-label="Left binder page">
-            <div class="page-heading">
-              <span class="page-label" id="left-page-label">Inside cover</span>
-              <span class="page-range" id="left-page-range"></span>
-            </div>
-            <div class="pocket-grid" id="left-grid"></div>
-          </section>
-          <div class="binder-spine" aria-hidden="true"><span></span></div>
-          <section class="binder-page" aria-label="Right binder page">
-            <div class="page-heading">
-              <span class="page-label" id="right-page-label">Page 1</span>
-              <span class="page-range" id="right-page-range"></span>
-            </div>
-            <div class="pocket-grid" id="right-grid"></div>
-          </section>
-        </div>
-      </section>
+      <div class="binder-area">
+        <section class="binder-wrap" aria-label="Two-page virtual binder">
+          <div class="binder" id="binder">
+            <section class="binder-page" aria-label="Left binder page">
+              <div class="page-heading">
+                <span class="page-label" id="left-page-label">Inside cover</span>
+                <span class="page-range" id="left-page-range"></span>
+              </div>
+              <div class="pocket-grid" id="left-grid"></div>
+            </section>
+            <div class="binder-spine" aria-hidden="true"><span></span></div>
+            <section class="binder-page" aria-label="Right binder page">
+              <div class="page-heading">
+                <span class="page-label" id="right-page-label">Page 1</span>
+                <span class="page-range" id="right-page-range"></span>
+              </div>
+              <div class="pocket-grid" id="right-grid"></div>
+            </section>
+          </div>
+        </section>
+
+        <nav class="generation-nav" aria-label="Jump to generation">
+          <p class="generation-nav-title">Generations</p>
+          <button type="button" data-generation="1" disabled>Gen 1</button>
+          <button type="button" data-generation="2" disabled>Gen 2</button>
+          <button type="button" data-generation="3" disabled>Gen 3</button>
+          <button type="button" data-generation="4" disabled>Gen 4</button>
+          <button type="button" data-generation="5" disabled>Gen 5</button>
+          <button type="button" data-generation="6" disabled>Gen 6</button>
+          <button type="button" data-generation="7" disabled>Gen 7</button>
+          <button type="button" data-generation="8" disabled>Gen 8</button>
+          <button type="button" data-generation="9" disabled>Gen 9</button>
+        </nav>
+      </div>
 
       <nav class="pagination" aria-label="Binder spread navigation">
         <button class="nav-button" id="previous-button" type="button" disabled>
@@ -98,6 +114,7 @@
         <span>Page 1 starts on the right; later spreads fill left then right, row by row.</span>
         <span>Card order follows the checklist.</span>
       </footer>
-    </main>
+      </main>
+    </div>
   </body>
 </html>
