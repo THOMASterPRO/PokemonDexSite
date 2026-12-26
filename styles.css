@@ -95,6 +95,13 @@ select:focus-visible {
   transition: background 120ms ease, color 120ms ease, transform 120ms ease;
 }
 
+.generation-nav button[aria-current="location"] {
+  border-color: var(--gold);
+  color: white;
+  background: var(--green-dark);
+  box-shadow: 0 0 0 2px rgba(201, 154, 78, 0.28);
+}
+
 .generation-nav button:hover:not(:disabled) {
   color: white;
   background: var(--green);

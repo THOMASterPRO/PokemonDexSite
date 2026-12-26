@@ -124,6 +124,17 @@ function getPageCount() {
   return Math.ceil(collection.length / getSlotsPerPage());
 }
 
+function getGenerationForEntry(entry) {
+  const dexNumber = Number(entry.pokedexNumber);
+  if (!Number.isInteger(dexNumber)) return null;
+
+  for (let index = generationStarts.length - 1; index >= 0; index -= 1) {
+    if (dexNumber >= generationStarts[index]) return index + 1;
+  }
+
+  return null;
+}
+
 function formatRange(entries) {
   if (entries.length === 0) return "Empty page";
   return `Cards ${entries[0].cardOrder}–${entries[entries.length - 1].cardOrder}`;
@@ -253,9 +264,19 @@ function renderSpread() {
   const firstCard = (leftEntries[0] ?? rightEntries[0])?.cardOrder ?? 0;
   const lastEntries = rightEntries.length > 0 ? rightEntries : leftEntries;
   const lastCard = lastEntries[lastEntries.length - 1]?.cardOrder ?? 0;
+  const currentEntry = [...leftEntries, ...rightEntries].reverse()
+    .find((entry) => /^\d+$/.test(entry.pokedexNumber));
+  const currentGeneration = currentEntry ? getGenerationForEntry(currentEntry) : null;
 
   renderPage(elements.leftGrid, leftEntries, leftPageNumber, rows, columns);
   renderPage(elements.rightGrid, rightEntries, rightPageNumber, rows, columns);
+  elements.generationButtons.forEach((button) => {
+    if (Number(button.dataset.generation) === currentGeneration) {
+      button.setAttribute("aria-current", "location");
+    } else {
+      button.removeAttribute("aria-current");
+    }
+  });
 
   elements.spreadLabel.textContent = `Spread ${spreadIndex + 1} of ${spreadCount}`;
   elements.spreadRange.textContent = `Cards ${firstCard}–${lastCard}`;
