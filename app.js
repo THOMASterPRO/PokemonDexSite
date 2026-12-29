@@ -25,7 +25,7 @@ const elements = {
 };
 
 const generationStarts = [1, 152, 252, 387, 494, 650, 722, 810, 906];
-// Alternate-form sprite IDs keyed by each entry's checklist card order.
+// Alternate-form sprite IDs keyed by each entry's original checklist order.
 const alternateSpriteIds = new Map([
   [20, 10091], [22, 10092], [29, 10100], [31, 10101], [33, 10102],
   [43, 10103], [45, 10104], [58, 10105], [60, 10106], [62, 10107],
@@ -46,12 +46,12 @@ const alternateSpriteIds = new Map([
   [740, 10018], [788, 10025], [792, 10026], [817, 10241], [819, 10242],
   [827, 10243], [834, 10181], [835, 10120], [838, 10086], [843, 10244],
   [861, 10123], [862, 10124], [863, 10125], [868, 10126], [869, 10152],
-  [871, 10127], [900, 10136], [905, 10143], [928, 10155], [929, 10156],
-  [975, 10182], [976, 10183], [981, 10184], [1008, 10185], [1010, 10186],
+  [871, 10127], [900, 10136], [928, 10155], [929, 10156],
+  [975, 10182], [981, 10184], [1008, 10185], [1010, 10186],
   [1012, 10187], [1024, 10188], [1026, 10189], [1030, 10191],
   [1042, 10272], [1044, 10248], [1048, 10249], [1060, 10254],
-  [1069, 10257], [1113, 10256], [1128, 10258], [1129, 10259],
-  [1134, 10255], [1152, 10263], [1171, 10273], [1172, 10274],
+  [1069, 10257], [1113, 10256], [1134, 10255], [1152, 10263],
+  [1171, 10273], [1172, 10274],
   [1173, 10275], [1181, 10276]
 ]);
 let collection = [];
@@ -168,7 +168,7 @@ function createPocket(entry, position, pageNumber) {
   spriteFrame.className = "card-sprite-frame";
   if (/^\d+$/.test(entry.pokedexNumber)) {
     const dexNumber = Number(entry.pokedexNumber);
-    const spriteIds = [alternateSpriteIds.get(entry.cardOrder) ?? dexNumber, dexNumber]
+    const spriteIds = [alternateSpriteIds.get(entry.originalCardOrder) ?? dexNumber, dexNumber]
       .filter((id, index, ids) => ids.indexOf(id) === index);
     const sprite = document.createElement("img");
     sprite.className = "card-sprite";
@@ -337,7 +337,8 @@ async function loadCollection() {
     collection = records.slice(1).map((record) => ({
       name: record[0]?.trim() ?? "",
       pokedexNumber: record[1]?.trim() ?? "",
-      cardOrder: Number(record[2])
+      cardOrder: Number(record[2]),
+      originalCardOrder: Number(record[3] || record[2])
     })).filter((entry) => entry.name && Number.isInteger(entry.cardOrder))
       .sort((first, second) => first.cardOrder - second.cardOrder);
 
